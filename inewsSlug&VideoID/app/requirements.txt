@@ -1,0 +1,4 @@
+Flask>=2.0
+python-dotenv>=0.20
+zeep>=4.0
+requests>=2.25
